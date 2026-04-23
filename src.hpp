@@ -92,7 +92,7 @@ class unique_ptr {
 };
 
 // 对于一个 unique_ptr，你最多只能存一个指针
-static_assert(sizeof(unique_ptr<int>) <= sizeof(void *)) ;
+static_assert(sizeof(unique_ptr<int>) <= sizeof(void *), "unique_ptr size must be <= sizeof(void*)") ;
 
 // 创建一个 unique_ptr，指向一个用 new 分配的 _Tp 对象
 template <typename _Tp>
